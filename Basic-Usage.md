@@ -60,7 +60,7 @@ This is useful in case you want to make sure all jobs are configured correctly o
 // checks timestamp = true of resource file (will not import jobs that where updated after the time stamp of the resource file). 
 // Local time zone is given as 0 - times in the resource file will not be altered. 
 // If time zone is set than times given in resource file are recalculated to UTC (and stored as such in the database)
-service.import("/resourceFile.json", true, 0);
+service.import("/resourceFile.json",true,0);
 ```
 
 #### Resource file format
