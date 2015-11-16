@@ -9,7 +9,7 @@ Include the `spikeify-cron.jar` lib in your project or add a maven dependency:
 <dependency>
     <groupId>com.spikeify</groupId>
     <artifactId>cron</artifactId>
-    <version>0.0.1</version>
+    <version>0.0.2</version>
 </dependency>
 ```
 
